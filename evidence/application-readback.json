@@ -1,0 +1,92 @@
+{
+  "scope": "Synthetic shift handoff, fixed recovery point",
+  "expected_handoff": {
+    "checkpoint": 2,
+    "committed_at": "2026-11-24T09:30:00Z",
+    "shift": "Morning service desk",
+    "open_p1_assignments": [
+      [
+        "HD-101",
+        "Network"
+      ],
+      [
+        "HD-103",
+        "Identity"
+      ]
+    ],
+    "known_closed_ticket": "HD-102"
+  },
+  "cases": [
+    {
+      "case": "current",
+      "integrity": [
+        "ok"
+      ],
+      "queries_succeeded": true,
+      "fresh": true,
+      "handoff_matches": true,
+      "decision": "RELEASE",
+      "checkpoint": [
+        2,
+        "2026-11-24T09:30:00Z"
+      ],
+      "open_p1_assignments": [
+        [
+          "HD-101",
+          "Network"
+        ],
+        [
+          "HD-103",
+          "Identity"
+        ]
+      ],
+      "known_ticket_status": "closed"
+    },
+    {
+      "case": "prior",
+      "integrity": [
+        "ok"
+      ],
+      "queries_succeeded": true,
+      "fresh": false,
+      "handoff_matches": false,
+      "decision": "HOLD",
+      "checkpoint": [
+        1,
+        "2026-11-24T09:15:00Z"
+      ],
+      "open_p1_assignments": [
+        [
+          "HD-101",
+          "Network"
+        ]
+      ],
+      "known_ticket_status": "closed"
+    },
+    {
+      "case": "wrong-team",
+      "integrity": [
+        "ok"
+      ],
+      "queries_succeeded": true,
+      "fresh": true,
+      "handoff_matches": false,
+      "decision": "HOLD",
+      "checkpoint": [
+        2,
+        "2026-11-24T09:30:00Z"
+      ],
+      "open_p1_assignments": [
+        [
+          "HD-101",
+          "Network"
+        ],
+        [
+          "HD-103",
+          "Support"
+        ]
+      ],
+      "known_ticket_status": "closed"
+    }
+  ]
+}

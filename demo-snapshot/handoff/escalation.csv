@@ -1,0 +1,4 @@
+service,primary_queue,backup_queue
+print,desk-west,desk-east
+inventory,desktop-support,service-operations
+payroll,business-apps,service-operations

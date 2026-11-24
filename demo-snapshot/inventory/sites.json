@@ -1,0 +1,4 @@
+{
+  "North": {"support_extension": "3100", "service_window": "08:00-17:00"},
+  "South": {"support_extension": "3200", "service_window": "09:00-18:00"}
+}

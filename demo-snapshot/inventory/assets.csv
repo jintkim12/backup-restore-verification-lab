@@ -1,0 +1,4 @@
+asset_id,model,site,state
+LAB-001,Model-A,North,ready
+LAB-002,Model-B,South,ready
+LAB-003,Model-A,North,repair

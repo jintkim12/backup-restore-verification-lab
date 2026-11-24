@@ -1,0 +1,30 @@
+{
+  "snapshot": "service-desk-handoff-v1",
+  "files": [
+    {
+      "path": "handoff/escalation.csv",
+      "bytes": 147,
+      "sha256": "d9fd4f63245f65b43c76791c4b3c0cb614ce2e0fd91e55b01733966c8d9c6c60"
+    },
+    {
+      "path": "inventory/assets.csv",
+      "bytes": 111,
+      "sha256": "efcbad7a82021e84aa4c86b12adf9171afd5619ebde675edbaf0077db712f3f7"
+    },
+    {
+      "path": "inventory/sites.json",
+      "bytes": 153,
+      "sha256": "196497aa9c0e357dd8fe533472ecacffe8a7d376f36e42a7d2bb25d930cfc7ee"
+    },
+    {
+      "path": "runbooks/print-recovery.txt",
+      "bytes": 160,
+      "sha256": "a85d3b779f4855a041c51550f23bdac88a76d0b9c5938721aa6269f402ad1f14"
+    },
+    {
+      "path": "runbooks/shift-opening.txt",
+      "bytes": 156,
+      "sha256": "e0c314129e87ea77817677d261b7f087c8d25f70b039ec53210c4a0380481767"
+    }
+  ]
+}

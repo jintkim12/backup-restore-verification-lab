@@ -1,0 +1,3 @@
+Open the shared queue and check for handoffs.
+Confirm site coverage against the support directory.
+Review escalations carried over from the previous shift.

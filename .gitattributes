@@ -1,0 +1,2 @@
+# The trusted baseline covers the exact bytes of these fixtures.
+demo-snapshot/** -text

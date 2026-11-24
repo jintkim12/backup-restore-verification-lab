@@ -1,0 +1,3 @@
+Confirm the affected site and collect the printer asset ID.
+Record the last successful print time.
+Send the incident to the queue listed in the escalation map.

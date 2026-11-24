@@ -1,0 +1,10 @@
+{
+  "checkpoint": 2,
+  "committed_at": "2026-11-24T09:30:00Z",
+  "shift": "Morning service desk",
+  "open_p1_assignments": [
+    ["HD-101", "Network"],
+    ["HD-103", "Identity"]
+  ],
+  "known_closed_ticket": "HD-102"
+}
