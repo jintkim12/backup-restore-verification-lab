@@ -85,17 +85,13 @@ def render_report(result):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Backup Restore Verification Lab | Evidence report</title><style>{CSS}</style></head>
-<body><main><header><div class="meta">IT operations &nbsp; / &nbsp; Recovery evidence</div>
-<h1>Backup restore verification</h1><p>Four candidate copies of a service desk handoff folder went through a local restore drill. Each destination was read back against the same retained file manifest.</p></header>
-<section class="stats" aria-label="Drill summary">
-<div><strong class="metric">{released} / {total}</strong><span class="label">Candidates released</span></div>
-<div><strong class="metric">{copied} / {total}</strong><span class="label">Transfers completed</span></div>
-<div><strong class="metric">{total-released}</strong><span class="label">Candidates held</span></div></section>
+<body><main><header><div class="meta">Jin Tae Kim / Recovery acceptance</div>
+<h1>File readback record</h1><p>All {copied} transfers completed. The destination matched the retained manifest in {released} of {total} copies.</p></header>
 <section><h2>Recovery decisions</h2>
 <p class="intro">Release requires every expected file to match its SHA-256 digest and byte count. Extra files also put a candidate on hold.</p>
 <div class="wrap"><table><thead><tr><th>Candidate</th><th>Transfer</th><th>Destination readback</th><th>Decision</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
-<p class="decision"><strong>Why hash the readback?</strong> Changing one support extension left the site directory at exactly {changed['observed']['bytes']} bytes. The restored file count and size both matched the baseline. Its digest caught the edit.</p></section>
+<p class="decision">The site directory was {changed['observed']['bytes']} bytes in both copies. One support extension differed, which changed the digest.</p></section>
 <section class="audit"><h2>Inspect the file evidence</h2>
 <p class="intro">Expand a candidate to compare expected and observed fingerprints and review the next action.</p>
 <div class="detailgroup">{''.join(case_detail(case) for case in cases)}</div></section>
